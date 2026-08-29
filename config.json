@@ -1,0 +1,55 @@
+{
+  "clientId": "1543241127447232572",
+  "guildId": "1538912279163048036",
+  "targetChannelId": "1539245951326228601",
+
+  "imageWaitSeconds": 60,
+
+  "departments": [
+    {
+      "label": "Supervisors",
+      "value": "supervisors",
+      "roleId": "1538944497147314227"
+    },
+    {
+      "label": "D PLTN",
+      "value": "dpltn",
+      "roleId": "1538944639808311316"
+    },
+    {
+      "label": "Gang & Narcotics Division",
+      "value": "gnd",
+      "roleId": "1538944620841668608"
+    },
+{
+      "label": "Robbery-Homicide Section Detectives",
+      "value": "rhsd",
+      "roleId": "1538944617045827665"
+    },
+{
+      "label": "Major Crimes Section Detectives",
+      "value": "mcsd",
+      "roleId": "1538944615153934476"
+    },
+{
+      "label": "Gang Enforcement Detail",
+      "value": "ged",
+      "roleId": "1538944627149766776"
+    },
+{
+      "label": "Internal Affairs Division",
+      "value": "iad",
+      "roleId": "1538944582560120982"
+    },
+{
+      "label": "Air Support Division",
+      "value": "air",
+      "roleId": "1538944654345502780"
+    },
+{
+      "label": "K9",
+      "value": "kpltn",
+      "roleId": "1538944643218149497"
+    }
+  ]
+}

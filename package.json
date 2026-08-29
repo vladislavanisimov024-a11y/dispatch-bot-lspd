@@ -1,0 +1,15 @@
+{
+  "name": "discord-request-bot",
+  "version": "1.0.0",
+  "description": "Discord-бот с командой /request: выбор подразделения через select menu, модалка с полями, приём скриншота локации и постинг Embed с пингом роли",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "deploy": "node deploy-commands.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
